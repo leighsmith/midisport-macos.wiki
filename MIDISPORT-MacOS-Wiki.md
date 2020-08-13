@@ -4,9 +4,8 @@ In addition to the [README.md](https://github.com/leighsmith/midisport-macos/blo
 
 At the moment, there are three main issues preventing the driver being usable to non-developer users:
 
-1. [Different drivers are created when the firmware is downloaded](https://github.com/leighsmith/midisport-macos/issues/3). Multiple versions of the device appear in Audio MIDI Setup.app, and the connections between drivers and devices in Audio MIDI Setup.app don't stay matching to the enabled driver. This is the major issue which prevents use of the driver for music production.
-2. [An updated packaging utility to produce an easily installable driver is needed](https://github.com/leighsmith/midisport-macos/issues/1). Without this, knowledge of Xcode and development systems is needed to test the software. 
-3. Support for the multiple other MIDISPORT compatible devices M-Audio produced. Further support needs to be added with testing.
+1. [An updated packaging utility to produce an easily installable driver is needed](https://github.com/leighsmith/midisport-macos/issues/1). Without this, knowledge of Xcode and development systems is needed to test the software. 
+2. Support for the multiple other MIDISPORT compatible devices M-Audio produced. Further support needs to be added with testing.
 
 Some of these issues already have bug tracking issue pages created, so all discussion can be found there, in detail. 
 
